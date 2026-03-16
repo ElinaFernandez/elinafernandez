@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Mi nombre es Elina Fernandez, soy venezolana y estudiante de Ingenieria Informatica.
+me gusta leer y aprender idiomas. actualmente hablo ingles, español e italiano, y estoy estudiando frances. me mude a El Salvador a los 13 años. Tengo una enfermedad cronica llamada Escoliosis.
 <!--
 **ElinaFernandez/elinafernandez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
